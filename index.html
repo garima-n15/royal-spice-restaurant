@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Royal Spice — An exquisite fine dining experience celebrating the art of Indian cuisine with modern elegance.">
+  <title>Royal Spice | Fine Dining Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-icon">✦</span>
+        Royal Spice
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#menu" class="nav__link">Menu</a></li>
+        <li><a href="#chef" class="nav__link">Chef</a></li>
+        <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+        <li><a href="#reservation" class="nav__link nav__link--cta">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <p class="hero__subtitle">Fine Dining Experience</p>
+        <h1 class="hero__title">Royal Spice</h1>
+        <p class="hero__description">Where centuries of culinary heritage meet contemporary artistry in an atmosphere of timeless elegance.</p>
+        <a href="#reservation" class="btn btn--primary">Reserve Your Table</a>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__image-wrapper reveal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Elegant restaurant interior with warm ambient lighting" loading="lazy" width="800" height="1000">
+          <div class="about__image-accent"></div>
+        </div>
+        <div class="about__content reveal">
+          <span class="section__label">Our Story</span>
+          <h2 class="section__title">A Legacy of Flavor &amp; Grace</h2>
+          <p class="about__text">Founded in 2008, Royal Spice has redefined fine dining by weaving together the rich tapestry of Indian gastronomy with international culinary techniques. Every dish tells a story — of spice routes, royal kitchens, and the passionate artisans who bring them to life.</p>
+          <p class="about__text">Our commitment to sourcing the finest ingredients, paired with impeccable service, has earned us recognition among the world's most discerning palates.</p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-number">18+</span>
+              <span class="about__stat-label">Years of Excellence</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number">3</span>
+              <span class="about__stat-label">Michelin Stars</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-number">50+</span>
+              <span class="about__stat-label">Signature Dishes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Culinary Artistry</span>
+          <h2 class="section__title">Featured Menu</h2>
+          <p class="section__subtitle">Handcrafted creations that celebrate the depth and diversity of Indian cuisine.</p>
+        </div>
+        <div class="menu__grid">
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1606843046080-45bf7a23c39f?w=600&q=80" alt="Lamb Rogan Josh — rich Kashmiri mutton curry in a bowl" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$48</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Lamb Rogan Josh</h3>
+              <p class="menu__card-desc">Slow-braised Kashmiri lamb in aromatic spices, finished with saffron and dried fenugreek.</p>
+              <span class="menu__card-tag">Signature</span>
+            </div>
+          </article>
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1772730065344-4cf131b39951?w=600&q=80" alt="Royal Butter Chicken — creamy tomato curry with naan bread" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$36</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Royal Butter Chicken</h3>
+              <p class="menu__card-desc">Tandoor-roasted chicken in a velvety tomato-cream sauce with house-made fenugreek butter.</p>
+              <span class="menu__card-tag">Chef's Choice</span>
+            </div>
+          </article>
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1691171047323-37acec85fc84?w=600&q=80" alt="Hyderabadi Biryani — aromatic saffron rice served in a traditional bowl" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$42</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Hyderabadi Biryani</h3>
+              <p class="menu__card-desc">Fragrant basmati rice layered with saffron, tender lamb, and caramelized onions, sealed in dum style.</p>
+              <span class="menu__card-tag">Heritage</span>
+            </div>
+          </article>
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1601899982456-2555673f3707?w=600&q=80" alt="Tandoori Tiger Prawns — jumbo prawns grilled on charcoal" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$52</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Tandoori Tiger Prawns</h3>
+              <p class="menu__card-desc">Jumbo prawns marinated in yogurt, Kashmiri chili, and charred in our clay tandoor oven.</p>
+              <span class="menu__card-tag">Seafood</span>
+            </div>
+          </article>
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1711790252168-079dad3ca226?w=600&q=80" alt="Paneer Malai Tikka — grilled cottage cheese with spices and onion rings" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$28</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Paneer Malai Tikka</h3>
+              <p class="menu__card-desc">Cottage cheese cubes in a creamy cashew marinade, grilled and served with mint chutney.</p>
+              <span class="menu__card-tag">Vegetarian</span>
+            </div>
+          </article>
+          <article class="menu__card reveal">
+            <div class="menu__card-image">
+              <img src="https://images.unsplash.com/photo-1666190092159-3171cf0fbb12?w=600&q=80" alt="Saffron Gulab Jamun — golden milk dumplings in rose syrup" loading="lazy" width="600" height="400">
+              <span class="menu__card-price">$18</span>
+            </div>
+            <div class="menu__card-body">
+              <h3 class="menu__card-title">Saffron Gulab Jamun</h3>
+              <p class="menu__card-desc">Hand-rolled milk dumplings soaked in rose-cardamom syrup, served with pistachio kulfi.</p>
+              <span class="menu__card-tag">Dessert</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef -->
+    <section class="chef section" id="chef">
+      <div class="container chef__grid">
+        <div class="chef__content reveal">
+          <span class="section__label">Meet the Master</span>
+          <h2 class="section__title">Chef Vikram Mehta</h2>
+          <p class="chef__text">With over 25 years of culinary mastery, Chef Vikram Mehta brings an unparalleled depth of knowledge to Royal Spice. Trained in the royal kitchens of Rajasthan and honed in Michelin-starred establishments across Europe, he crafts each plate as a work of art.</p>
+          <p class="chef__text">His philosophy is simple: honor tradition, embrace innovation, and never compromise on quality. Under his guidance, Royal Spice has become a destination for those who seek the extraordinary.</p>
+          <blockquote class="chef__quote">
+            <p>"Cooking is not just about feeding the body — it is about nourishing the soul with memories, aromas, and love."</p>
+            <cite>— Chef Vikram Mehta</cite>
+          </blockquote>
+        </div>
+        <div class="chef__image-wrapper reveal">
+          <div class = "chef_image_wrapper">
+           </div>
+          <img src = "https://i0.wp.com/www.smartfood.org/wp-content/uploads/2020/02/SanjeevKapoor.png?fit=898%2C685&ssl=1" alt = "Chef Vikram Mehta In The Kitchen" height = "685" width ="898">
+          <div class = "chef_badge">
+          <span class = "chef_badge_number">25</span>
+          <span class = "chef_badge_text">Years Experience</span>
+          </div>
+        
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Guest Experiences</span>
+          <h2 class="section__title">What Our Guests Say</h2>
+        </div>
+        <div class="testimonials__grid">
+          <article class="testimonial__card reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">"An absolutely transcendent dining experience. The Lamb Rogan Josh was the finest I've ever tasted, and the ambiance felt like stepping into a palace."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">EJ</div>
+              <div>
+                <span class="testimonial__name">Eleanor James</span>
+                <span class="testimonial__role">Food Critic, The Gourmet Review</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial__card reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">"Royal Spice redefined my understanding of Indian cuisine. Every course was a revelation — impeccable service, stunning presentation, unforgettable flavors."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">MR</div>
+              <div>
+                <span class="testimonial__name">Marcus Reynolds</span>
+                <span class="testimonial__role">Michelin Guide Inspector</span>
+              </div>
+            </div>
+          </article>
+          <article class="testimonial__card reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <p class="testimonial__text">"We celebrated our anniversary here and it was magical. The staff anticipated our every need, and Chef Vikram's tasting menu was pure poetry on a plate."</p>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">SP</div>
+              <div>
+                <span class="testimonial__name">Sarah &amp; Priya Patel</span>
+                <span class="testimonial__role">Regular Guests</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation section" id="reservation">
+      <div class="container reservation__wrapper">
+        <div class="reservation__info reveal">
+          <span class="section__label">Book a Table</span>
+          <h2 class="section__title">Make a Reservation</h2>
+          <p class="reservation__text">Join us for an evening of extraordinary flavors. We recommend booking at least 48 hours in advance for weekend dining.</p>
+          <div class="reservation__details">
+            <div class="reservation__detail">
+              <span class="reservation__detail-icon">◷</span>
+              <div>
+                <strong>Dinner Service</strong>
+                <p>Tue – Sun: 6:00 PM – 11:00 PM</p>
+              </div>
+            </div>
+            <div class="reservation__detail">
+              <span class="reservation__detail-icon">☎</span>
+              <div>
+                <strong>Call Us</strong>
+                <p>+1 (212) 555-0198</p>
+              </div>
+            </div>
+            <div class="reservation__detail">
+              <span class="reservation__detail-icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <p>reservations@royalspice.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="reservation__form reveal" id="reservationForm">
+          <div class="form__group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form__group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (000) 000-0000" required>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form__group">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="" disabled selected>Select time</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="19:30">7:30 PM</option>
+                <option value="20:00">8:00 PM</option>
+                <option value="20:30">8:30 PM</option>
+                <option value="21:00">9:00 PM</option>
+                <option value="21:30">9:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="guests">Number of Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="" disabled selected>Select guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="7">7+ Guests</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="requests">Special Requests</label>
+            <textarea id="requests" name="requests" rows="3" placeholder="Dietary requirements, celebrations, seating preferences..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Confirm Reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Visit Us</span>
+          <h2 class="section__title">Contact &amp; Location</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__card reveal">
+            <span class="contact__icon">⌖</span>
+            <h3>Address</h3>
+            <p>42 Madison Avenue<br>New York, NY 10022<br>United States</p>
+          </div>
+          <div class="contact__card reveal">
+            <span class="contact__icon">◷</span>
+            <h3>Hours</h3>
+            <p>Monday: Closed<br>Tuesday – Sunday<br>6:00 PM – 11:00 PM</p>
+          </div>
+          <div class="contact__card reveal">
+            <span class="contact__icon">☎</span>
+            <h3>Phone</h3>
+            <p>+1 (212) 555-0198<br>+1 (212) 555-0199</p>
+          </div>
+          <div class="contact__card reveal">
+            <span class="contact__icon">✉</span>
+            <h3>Email</h3>
+            <p>info@royalspice.com<br>reservations@royalspice.com</p>
+          </div>
+        </div>
+        <div class="contact__map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2412648750455!2d-73.98823492346688!3d40.75889597132681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1718300000000!5m2!1sen!2sus"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Royal Spice location map">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="footer__logo">
+          <span class="nav__logo-icon">✦</span>
+          Royal Spice
+        </a>
+        <p class="footer__tagline">Elevating Indian cuisine to an art form since 2008.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#chef">Meet the Chef</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Private Dining</a></li>
+          <li><a href="#">Wine List</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer__newsletter">
+        <h4>Stay Connected</h4>
+        <p>Subscribe for exclusive events and seasonal menus.</p>
+        <form class="footer__newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required aria-label="Email for newsletter">
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 Royal Spice. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
