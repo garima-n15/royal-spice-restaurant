@@ -1189,10 +1189,6 @@ textarea {
     height: 400px;
   }
 
-  .chef__image-wrapper {
-    order: -1;
-  }
-
   .chef__image-wrapper img {
     height: 450px;
   }
